@@ -131,12 +131,12 @@ chúng ta có thể đạt được thành công."
 **Vấn đề**: Dùng từ chung chung, thiếu dữ liệu cụ thể
 
 **Đề xuất**:
-
+```diff
 - Trong bối cảnh thị trường lao động ngày càng cạnh tranh,
 + Theo khảo sát của VnExpress (2024), có 65% người trẻ gặp khó khăn
   việc tìm kiếm môi trường làm việc phù hợp là một thách thức lớn
-- đối với người trẻ. Tuy nhiên, với những nỗ lực không ngừng,
-+ đối với người trẻ. Từ tháng 1-3/2024, team đã tuyển được 15 ứng viên
+- Tuy nhiên, với những nỗ lực không ngừng,
++ Từ tháng 1-3/2024, team đã tuyển được 15 ứng viên
 - chúng ta có thể đạt được thành công.
 + phù hợp, đạt tỷ lệ giữ chân 80%.
 ```
