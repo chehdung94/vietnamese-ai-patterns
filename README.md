@@ -131,7 +131,7 @@ chúng ta có thể đạt được thành công."
 **Vấn đề**: Dùng từ chung chung, thiếu dữ liệu cụ thể
 
 **Đề xuất**:
-```diff
+
 - Trong bối cảnh thị trường lao động ngày càng cạnh tranh,
 + Theo khảo sát của VnExpress (2024), có 65% người trẻ gặp khó khăn
   việc tìm kiếm môi trường làm việc phù hợp là một thách thức lớn
@@ -151,7 +151,7 @@ chúng ta có thể đạt được thành công."
 - Thay "ngày càng cạnh tranh" → Số liệu 65%
 - Thay "thách thức lớn" → Nêu vấn đề cụ thể
 - Thay "Tuy nhiên, với nỗ lực" → Kết quả đạt được (15 người, 80%)
-```
+
 ## 📚 Tài liệu
 
 ### Tài liệu chính
