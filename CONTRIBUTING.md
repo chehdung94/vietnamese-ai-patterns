@@ -20,11 +20,13 @@ Found a new AI writing pattern in Vietnamese? Please share!
 
 ### 2. Submit Examples
 
-Have real before/after transformations? We'd love to include them!
+Have sanitized before/after transformations? We'd love to include them.
 
 **Requirements:**
-- Must be real examples (not fabricated)
-- Include both AI and human versions
+- Must be sanitized or anonymized before submission
+- Do not include client data, internal documents, logs, prompts, exports, private messages, names, emails, account IDs, or confidential context
+- Synthetic examples are acceptable when clearly marked as synthetic
+- Include both AI-like and human-style versions
 - Explain the improvements
 - Specify the context (technical, business, etc.)
 
