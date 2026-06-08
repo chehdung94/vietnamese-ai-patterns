@@ -2,6 +2,22 @@
 
 All notable changes to the Vietnamese AI Patterns skill.
 
+## [1.3.0] - 2026-06-08
+
+### Added
+- English beta language pack for AI-like writing pattern detection.
+- Multilingual-ready Core + Language Packs structure.
+- Language routing with `--language auto|vi|en`.
+- JSON pattern data under `scripts/data/`.
+- Modular detectors under `scripts/detectors/`.
+- Pytest coverage for Vietnamese, English, natural samples, business text, Wikipedia-style text, and Vietnamese technical text.
+- Pre-publish checklist and sample detailed report.
+
+### Changed
+- `scripts/analyze_text.py` now supports Vietnamese and English.
+- `scripts/generate_report.py` now supports JSON input from stdin using `-`.
+
+
 ## [1.2.0] - 2026-04-08
 
 ### Added
@@ -10,12 +26,12 @@ All notable changes to the Vietnamese AI Patterns skill.
   - Paragraph-by-Paragraph Review
   - Document-Level Assessment
   - Human-Style Editing Suggestions
-- **Semantic Analysis** (`references/semantic-analysis.md`): Deep semantic detection
+- **Semantic Analysis** (`references/core/semantic-analysis.md`): Deep semantic detection
   - Argument depth analysis
   - Human elements detection (personal voice, cultural references, emotional nuance)
   - Argument structure analysis
   - Confidence assessment framework
-- **Creative Writing Context** (`references/context-guides/creative-writing.md`)
+- **Creative Writing Context** (`references/languages/vi/context-guides/creative-writing.md`)
 - **20 AI Patterns** (up from 12): Including Vietnamese-specific indicators
   - Overly Perfect Structure
   - Abstract Over Concrete
