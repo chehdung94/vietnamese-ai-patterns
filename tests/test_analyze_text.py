@@ -78,6 +78,20 @@ def test_english_wikipedia_ai_like_patterns():
     assert "citation_artifact" in medium
 
 
+def test_english_wikipedia_deep_patterns():
+    result = run_analyzer("en/wikipedia_deep_ai_like.txt", "en")
+    high = pattern_names(result, "high")
+    medium = pattern_names(result, "medium")
+    low = pattern_names(result, "low")
+    assert "notability_name_dropping" in high
+    assert "unsupported_notability_claim" in high
+    assert "authority_stacking" in high
+    assert "citation_artifact" in medium
+    assert "generic_disclaimer" in medium
+    assert "heading_artifact" in low
+    assert result["ai_likeness_score"] >= 60
+
+
 def test_vietnamese_technical_ai_like_patterns():
     result = run_analyzer("vi/technical_ai_like.txt", "vi")
     high = pattern_names(result, "high")
