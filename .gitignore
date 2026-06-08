@@ -24,3 +24,20 @@ Thumbs.db
 *.tmp
 *.temp
 test_*.txt
+
+# Generated outputs
+reports/
+outputs/
+*.log
+
+# Private input documents and data
+input/
+private/
+client-data/
+*.docx
+*.xlsx
+*.csv
+*.pdf
+
+# Cursor local metadata
+.cursor/
