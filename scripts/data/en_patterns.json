@@ -1,0 +1,26 @@
+{
+  "language": "en",
+  "patterns": {
+    "high": [
+      {"name": "significance_inflation", "regex": "\\b(pivotal moment|testament to|transformative potential|marks? a significant milestone|plays? a crucial role)\\b"},
+      {"name": "formulaic_future", "regex": "\\b(despite challenges|future looks bright|exciting times lie ahead|continues to thrive)\\b"},
+      {"name": "promotional_language", "regex": "\\b(nestled within|breathtaking|seamless|world-class|powerful and intuitive)\\b"},
+      {"name": "vague_attribution", "regex": "\\b(experts believe|many argue|it is widely recognized|observers note)\\b"},
+      {"name": "notability_name_dropping", "regex": "\\b(Forbes|Wired|TechCrunch|New York Times|BBC|CNN)\\b.*\\b(covered|featured|reported|mentioned)\\b|\\b(covered|featured|reported|mentioned)\\b.*\\b(Forbes|Wired|TechCrunch|New York Times|BBC|CNN)\\b"},
+      {"name": "superficial_analysis", "regex": "\\b(symboliz(?:es|ing)|reflect(?:s|ing)|showcas(?:es|ing))\\b.*\\b(impact|importance|potential|industry|era)\\b"}
+    ],
+    "medium": [
+      {"name": "ai_vocabulary", "regex": "\\b(delve|landscape|realm|underscore|showcase|foster|leverage|robust|holistic|dynamic)\\b"},
+      {"name": "copula_avoidance", "regex": "\\b(serves as|stands as|functions as|acts as)\\b"},
+      {"name": "negative_parallelism", "regex": "\\b(not just|not merely|not only)\\b.*\\b(but also|but)\\b"},
+      {"name": "rule_of_three", "regex": "\\b[a-z]+, [a-z]+, and [a-z]+\\b"},
+      {"name": "citation_artifact", "regex": "\\[(citation needed|source needed|clarification needed)\\]"},
+      {"name": "generic_alignment", "regex": "\\b(streamlines operations|culture of innovation|across the organization)\\b"}
+    ],
+    "low": [
+      {"name": "inline_header_style", "regex": "\\*\\*[^*]{2,40}:\\*\\*"},
+      {"name": "em_dash", "regex": "--|—"},
+      {"name": "generic_intro", "regex": "\\b(in today's world|in the modern era|rapidly evolving)\\b"}
+    ]
+  }
+}

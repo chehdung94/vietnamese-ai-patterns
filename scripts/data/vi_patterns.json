@@ -1,0 +1,26 @@
+{
+  "language": "vi",
+  "patterns": {
+    "high": [
+      {"name": "buoc_ngoat_quan_trong", "regex": "\\b(buoc ngoat quan trong|bước ngoặt quan trọng)\\b"},
+      {"name": "vai_tro_then_chot", "regex": "\\b(vai tro then chot|vai trò then chốt)\\b"},
+      {"name": "mac_du_thach_thuc", "regex": "\\b(mac du|mặc dù)\\b.*\\b(thach thuc|thách thức)\\b"},
+      {"name": "he_sinh_thai", "regex": "\\b(he sinh thai|hệ sinh thái)\\b"},
+      {"name": "dot_pha", "regex": "\\b(dot pha|đột phá)\\b"},
+      {"name": "tien_phong", "regex": "\\b(tien phong|tiên phong)\\b"},
+      {"name": "minh_chung_cho", "regex": "\\b(minh chung cho|minh chứng cho)\\b"}
+    ],
+    "medium": [
+      {"name": "hon_nua", "regex": "\\b(hon nua|hơn nữa)\\b"},
+      {"name": "toi_uu_hoa", "regex": "\\b(toi uu hoa|tối ưu hóa)\\b"},
+      {"name": "thuc_day", "regex": "\\b(thuc day|thúc đẩy)\\b"},
+      {"name": "han_viet_formality", "regex": "\\b(nang cao nang luc|nâng cao năng lực|quan tri|quản trị|thuc thi|thực thi|dong bo|đồng bộ)\\b"},
+      {"name": "khong_chi_ma_con", "regex": "\\b(khong chi|không chỉ)\\b.*\\b(ma con|mà còn)\\b"},
+      {"name": "di_sau_vao", "regex": "\\b(di sau vao|đi sâu vào)\\b"}
+    ],
+    "low": [
+      {"name": "dong_thoi", "regex": "\\b(dong thoi|đồng thời)\\b"},
+      {"name": "ve_mat", "regex": "\\b(ve mat|về mặt)\\b"}
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+The team fixed two export bugs on Monday. Users can now filter alerts by owner and download the result as a CSV file.

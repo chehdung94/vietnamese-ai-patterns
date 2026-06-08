@@ -28,7 +28,7 @@ Ví dụ thực tế về cách bộ skill tận dụng nghiên cứu từ ViDet
 - **Độ dài**: 850 từ, 12 đoạn
 - **Ngữ cảnh**: Informal, personal
 
-**Load context guide**: [`creative-writing.md`](references/context-guides/creative-writing.md)
+**Load context guide**: [`creative-writing.md`](references/languages/vi/context-guides/creative-writing.md)
 
 > "Creative writing nên có personal voice, cultural references, emotional authenticity"
 
@@ -41,7 +41,7 @@ Ví dụ thực tế về cách bộ skill tận dụng nghiên cứu từ ViDet
 **Text**:
 > "Trong bối cảnh thị trường lao động ngày càng cạnh tranh, việc tìm kiếm môi trường làm việc phù hợp là một thách thức lớn đối với người trẻ. Tuy nhiên, với những nỗ lực không ngừng, chúng ta có thể đạt được thành công."
 
-**Pattern Detection** (dựa trên [`ai-patterns-catalog.md`](references/ai-patterns-catalog.md)):
+**Pattern Detection** (dựa trên [`ai-patterns-catalog.md`](references/languages/vi/ai-patterns-catalog.md)):
 
 | Pattern | Severity | Từ ViDetect |
 |---------|----------|-------------|
@@ -56,7 +56,7 @@ Ví dụ thực tế về cách bộ skill tận dụng nghiên cứu từ ViDet
 
 #### Đoạn 1 - Phân tích Semantic
 
-**Đọc**: [`semantic-analysis.md`](references/semantic-analysis.md)
+**Đọc**: [`semantic-analysis.md`](references/core/semantic-analysis.md)
 
 **Kiểm tra Human Elements**:
 
@@ -264,11 +264,11 @@ thì thấy vui vì mình grow up được chút chút.
 ## 🎯 Tóm tắt cách tận dụng ViDetect
 
 ### 1. Pattern Detection
-- Dùng 20 patterns từ [`ai-patterns-catalog.md`](references/ai-patterns-catalog.md)
+- Dùng 20 patterns từ [`ai-patterns-catalog.md`](references/languages/vi/ai-patterns-catalog.md)
 - Patterns dựa trên ViDetect research (perplexity, burstiness, particles)
 
 ### 2. Semantic Analysis
-- Kiểm tra 6 human elements từ [`semantic-analysis.md`](references/semantic-analysis.md)
+- Kiểm tra 6 human elements từ [`semantic-analysis.md`](references/core/semantic-analysis.md)
 - Dựa trên ViDetect: personal voice, cultural refs, emotional nuance
 
 ### 3. Vietnamese-Specific
@@ -391,8 +391,8 @@ hiệu quả và bền vững cho doanh nghiệp."
 
 - [`WORKFLOW.md`](WORKFLOW.md) - Luồng 4 bước đầy đủ
 - [`videtect-research.md`](references/videtect-research.md) - Chi tiết nghiên cứu
-- [`semantic-analysis.md`](references/semantic-analysis.md) - Phân tích ngữ nghĩa
-- [`ai-patterns-catalog.md`](references/ai-patterns-catalog.md) - 20 patterns
+- [`semantic-analysis.md`](references/core/semantic-analysis.md) - Phân tích ngữ nghĩa
+- [`ai-patterns-catalog.md`](references/languages/vi/ai-patterns-catalog.md) - 20 patterns
 
 ---
 

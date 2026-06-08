@@ -1,8 +1,8 @@
 ---
 name: vietnamese-ai-patterns
 description: >
-  Identify AI-generated text patterns in Vietnamese writing and provide correction guidance.
-  Use when users need to: (1) Check Vietnamese text for AI writing signs,
+  Identify AI-generated text patterns in Vietnamese and English writing and provide correction guidance.
+  Use when users need to: (1) Check Vietnamese or English text for AI writing signs,
   (2) Get quick AI-likeness assessment with severity indicators,
   (3) Receive specific correction suggestions, (4) Compare before/after versions,
   (5) Generate detailed analysis reports on request.
@@ -11,7 +11,7 @@ description: >
 
 # Vietnamese AI Patterns
 
-Identify AI-generated text patterns in Vietnamese writing and provide correction guidance.
+Identify AI-generated text patterns in Vietnamese and English writing and provide correction guidance. The skill is now structured for future multilingual expansion using core logic plus language packs.
 
 ## Quick Start
 
@@ -45,17 +45,40 @@ Only generate full markdown report when user explicitly requests:
 - "Export full analysis"
 - "Generate markdown report"
 
+## Language Routing
+
+Before pattern review, determine language:
+
+1. If user specifies Vietnamese or English, use that language pack.
+2. If user does not specify language, use `auto` routing.
+3. If the text is mixed or too short, state low routing confidence and ask if needed.
+
+Reference routing:
+
+- Core workflow: `references/core/detection-workflow.md`
+- Language routing: `references/core/language-routing.md`
+- Vietnamese pack: `references/languages/vi/`
+- English beta pack: `references/languages/en/`
+
 ## Detection Layers
 
 ### Layer 1: Quick Scan
 
-Check for 🔴 HIGH severity patterns first:
+Check for high severity patterns in the selected language pack first.
+
+Vietnamese examples:
 - "bước ngoặt quan trọng"
 - "vai trò then chốt"
 - "mặc dù...thách thức"
 - "hệ sinh thái"
 
-If 3+ high severity found → Score likely >60
+English examples:
+- "significant milestone"
+- "plays a crucial role"
+- "experts believe"
+- promotional or Wikipedia-style name dropping without substance
+
+If 3+ high severity categories are found, score likely exceeds 60.
 
 ### Layer 2: Deep Analysis
 
@@ -66,11 +89,20 @@ Analyze 🟡 MEDIUM and 🟢 LOW severity patterns:
 
 ### Layer 3: Context Adjustment
 
-Read appropriate context guide:
-- Technical docs → `references/context-guides/technical-writing.md`
-- Business emails → `references/context-guides/business-communication.md`
-- Academic papers → `references/context-guides/academic-papers.md`
-- Creative writing → `references/context-guides/creative-writing.md`
+Read appropriate context guide after language routing:
+
+Vietnamese:
+- Technical docs → `references/languages/vi/context-guides/technical-writing.md`
+- Business emails → `references/languages/vi/context-guides/business-communication.md`
+- Academic papers → `references/languages/vi/context-guides/academic-papers.md`
+- Creative writing → `references/languages/vi/context-guides/creative-writing.md`
+
+English:
+- Technical docs → `references/languages/en/context-guides/technical-writing.md`
+- Business communication → `references/languages/en/context-guides/business-communication.md`
+- Academic writing → `references/languages/en/context-guides/academic-writing.md`
+- Creative writing → `references/languages/en/context-guides/creative-writing.md`
+- Wikipedia editing → `references/languages/en/context-guides/wikipedia-editing.md`
 
 ### Layer 4: Research-Based Detection (Advanced)
 
@@ -105,19 +137,24 @@ Based on ViDetect Dataset (6.800 samples) and Vietnamese NLP research:
 ### Quick Analysis
 
 ```bash
-python3 scripts/analyze_text.py <input_file.txt>
+python scripts/analyze_text.py <input_file.txt> --language auto
+python scripts/analyze_text.py <input_file.txt> --language vi
+python scripts/analyze_text.py <input_file.txt> --language en
 ```
 
-Output: JSON with score and findings
+Output: JSON with language, score, level, and findings.
 
 ### Generate Report (when requested)
 
 ```bash
-# Quick summary (default)
-python3 scripts/generate_report.py results.json quick
+# Quick summary from saved JSON
+python scripts/generate_report.py results.json quick
 
-# Detailed markdown report
-python3 scripts/generate_report.py results.json detailed
+# Detailed markdown report from saved JSON
+python scripts/generate_report.py results.json detailed
+
+# Pipeline from analyzer stdout
+python scripts/analyze_text.py input.txt --language en | python scripts/generate_report.py - quick
 ```
 
 ## Output Formats
@@ -143,26 +180,30 @@ python3 scripts/generate_report.py results.json detailed
 
 ### Format 2: Detailed Report (ON REQUEST)
 
-See `assets/detailed-report-template.md` for full structure.
+See `docs/examples/sample-detailed-report.md` for a sample detailed report structure.
 
 ## When to Read References
 
 ### Always Read
-- `references/ai-patterns-catalog.md` - Complete pattern list with examples
-- `references/severity-framework.md` - Scoring rules and thresholds
+- `references/core/detection-workflow.md` - Shared detection workflow
+- `references/core/severity-framework.md` - Scoring rules and thresholds
+- `references/core/false-positive-guidelines.md` - Context and safety guardrails
+
+### Read by Language
+- Vietnamese → `references/languages/vi/ai-patterns-catalog.md`
+- English → `references/languages/en/ai-patterns-catalog.md`
 
 ### Read by Context
-- Technical writing → `references/context-guides/technical-writing.md`
-- Business communication → `references/context-guides/business-communication.md`
-- Academic papers → `references/context-guides/academic-papers.md`
-- Creative writing → `references/context-guides/creative-writing.md`
+- Vietnamese context guides → `references/languages/vi/context-guides/`
+- English context guides → `references/languages/en/context-guides/`
 
 ### Read for Examples
-- `references/before-after-examples.md` - Real-world transformations
+- Vietnamese examples → `references/languages/vi/before-after-examples.md`
+- English examples → `references/languages/en/before-after-examples.md`
 
 ### Read for Workflow
 - `WORKFLOW.md` - Complete document review workflow
-- `references/semantic-analysis.md` - Deep semantic analysis guide
+- `references/core/semantic-analysis.md` - Deep semantic analysis guide
 
 ## Core Principles
 

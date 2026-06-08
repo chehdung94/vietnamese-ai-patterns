@@ -1,8 +1,8 @@
 # Vietnamese AI Patterns - Review Workflow
 
-Complete workflow for reviewing documents and providing human-style editing suggestions.
+Complete workflow for reviewing documents and providing human-style editing suggestions. Supports Vietnamese and English, with language-specific pattern packs and shared scoring principles.
 
-**Dựa trên**: [ViDetect Dataset](references/videtect-research.md), [Multilingual-E5 & BERT](references/research-foundation.md), [Stylometry Research](references/semantic-analysis.md), [Vietnamese NLP](references/research-foundation.md)
+**Dựa trên**: [ViDetect Dataset](references/videtect-research.md), [Multilingual-E5 & BERT](references/research-foundation.md), [Stylometry Research](references/core/semantic-analysis.md), [Vietnamese NLP](references/research-foundation.md)
 
 ---
 
@@ -10,6 +10,8 @@ Complete workflow for reviewing documents and providing human-style editing sugg
 
 ```
 User Upload Document
+        ↓
+[0] Language Routing
         ↓
 [1] Document Analysis
         ↓
@@ -35,6 +37,26 @@ Final Report
 
 ---
 
+## Step 0: Language Routing
+
+Before document review, select language pack:
+
+| Input | Action |
+|-------|--------|
+| User specifies Vietnamese | Use `references/languages/vi/` |
+| User specifies English | Use `references/languages/en/` |
+| User does not specify | Use `--language auto` or heuristic routing |
+| Mixed or very short text | State low confidence and ask user if needed |
+
+Shared references:
+
+- `references/core/detection-workflow.md`
+- `references/core/language-routing.md`
+- `references/core/severity-framework.md`
+- `references/core/false-positive-guidelines.md`
+
+---
+
 ## Step 1: Document Analysis
 
 ### 1.1 Initial Assessment
@@ -45,11 +67,20 @@ Final Report
 - Academic (papers, thesis)
 - Creative (blogs, fiction, social media)
 
-**Load appropriate context guide:**
-- `references/context-guides/technical-writing.md`
-- `references/context-guides/business-communication.md`
-- `references/context-guides/academic-papers.md`
-- `references/context-guides/creative-writing.md`
+**Load appropriate context guide after language routing:**
+
+Vietnamese:
+- `references/languages/vi/context-guides/technical-writing.md`
+- `references/languages/vi/context-guides/business-communication.md`
+- `references/languages/vi/context-guides/academic-papers.md`
+- `references/languages/vi/context-guides/creative-writing.md`
+
+English:
+- `references/languages/en/context-guides/technical-writing.md`
+- `references/languages/en/context-guides/business-communication.md`
+- `references/languages/en/context-guides/academic-writing.md`
+- `references/languages/en/context-guides/creative-writing.md`
+- `references/languages/en/context-guides/wikipedia-editing.md`
 
 ### 1.2 Quick Scan
 
@@ -73,7 +104,7 @@ Final Report
 For each paragraph, analyze:
 
 #### A. Pattern Detection
-Check against [`references/ai-patterns-catalog.md`](references/ai-patterns-catalog.md):
+Check against selected language catalog: `references/languages/vi/ai-patterns-catalog.md` or `references/languages/en/ai-patterns-catalog.md`.
 
 | Severity | Check | Points |
 |----------|-------|--------|
@@ -95,7 +126,7 @@ Check against [`references/ai-patterns-catalog.md`](references/ai-patterns-catal
 ```
 
 #### B. Semantic Analysis
-Check against [`references/semantic-analysis.md`](references/semantic-analysis.md):
+Check against [`references/core/semantic-analysis.md`](references/core/semantic-analysis.md):
 
 | Element | Present? | Notes |
 |---------|----------|-------|
