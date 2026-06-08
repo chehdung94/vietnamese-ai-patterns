@@ -1,8 +1,14 @@
+<p align="right">
+  <a href="./README.md"><strong>Tiếng Việt</strong></a>
+  |
+  <a href="./README.en.md">English</a>
+</p>
+
 <div align="center">
 
 # Vietnamese AI Patterns
 
-**Vietnamese-first AI writing pattern skill with English beta and multilingual-ready language packs**
+**Skill phát hiện AI writing pattern cho tiếng Việt, có English beta và kiến trúc language pack để mở rộng đa ngôn ngữ**
 
 [![Version](https://img.shields.io/badge/version-1.3.0-blue.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
@@ -22,36 +28,36 @@
 ### ✨ Tính năng nổi bật
 
 - 🔍 **20+ Vietnamese Patterns** - Phát hiện dấu hiệu AI qua 3 mức độ nghiêm trọng
-- 🇬🇧 **English beta language pack** - Detect English AI-like writing signs based on public pattern guidance
-- 🌐 **Multilingual-ready architecture** - Core workflow + language packs for future expansion
+- 🇬🇧 **English beta language pack** - Detect dấu hiệu AI-like writing trong tiếng Anh dựa trên public pattern guidance
+- 🌐 **Multilingual-ready architecture** - Core workflow + language packs để mở rộng ngôn ngữ trong tương lai
 - 🧠 **Phân tích ngữ nghĩa** - Kiểm tra sâu hơn pattern matching
 - 📊 **Chấm điểm thông minh** - 0-100 điểm với đánh giá độ tin cậy
 - 📝 **Workflow hoàn chỉnh** - Phân tích từng đoạn + toàn tài liệu
 - 🎯 **Ngữ cảnh đa dạng** - Technical, Business, Academic, Creative, Wikipedia-style review
 - 🇻🇳 **Đặc thù tiếng Việt** - Phát hiện thiếu từ đuôi, từ láy, lượng từ
 
-### Supported languages
+### Ngôn ngữ hỗ trợ
 
-| Language | Status | Main docs |
-|----------|--------|-----------|
+| Ngôn ngữ | Trạng thái | Tài liệu chính |
+|----------|------------|----------------|
 | Vietnamese (`vi`) | Stable | `references/languages/vi/` |
 | English (`en`) | Beta | `references/languages/en/` |
 | Auto routing (`auto`) | Basic heuristic | `references/core/language-routing.md` |
 
-### Repository layout
+### Cấu trúc repo
 
 ```text
-references/core/              Shared workflow, scoring, false-positive guidance
-references/languages/vi/      Vietnamese pattern catalog and context guides
-references/languages/en/      English beta pattern catalog and context guides
-scripts/data/                 Machine-readable regex pattern packs
-scripts/detectors/            Language-specific detector modules
-tests/                        Public sanitized tests and samples
+references/core/              Workflow chung, scoring, false-positive guidance
+references/languages/vi/      Pattern catalog và context guide cho tiếng Việt
+references/languages/en/      Pattern catalog và context guide cho English beta
+scripts/data/                 Pattern pack dạng JSON/regex cho scripts
+scripts/detectors/            Detector module theo từng ngôn ngữ
+tests/                        Test và sample đã sanitize để public
 ```
 
 ### Script quick use
 
-Create or provide a UTF-8 text file, then run:
+Tạo hoặc cung cấp file text UTF-8, sau đó chạy:
 
 ```bash
 python scripts/analyze_text.py input.txt --language auto
@@ -61,42 +67,42 @@ python scripts/analyze_text.py input.txt --language en | python scripts/generate
 python scripts/analyze_text.py input.txt --language en | python scripts/generate_report.py - detailed
 ```
 
-Supported `--language` values:
+Các giá trị `--language` hỗ trợ:
 
-- `auto` - basic heuristic routing
+- `auto` - language routing bằng heuristic cơ bản
 - `vi` - Vietnamese language pack
 - `en` - English beta language pack
 
-**Safety note:** this repository is intended for public skill code, documentation, and sanitized samples only. Do not commit private reports, exports, logs, prompts, client data, or any organization-specific materials. The score describes pattern density, not proof of AI authorship.
+**Safety note:** repo này chỉ dành cho skill code, tài liệu và sample đã sanitize để public. Không commit private report, export, log, prompt, client data hoặc nội dung riêng của tổ chức. Score mô tả pattern density, không phải bằng chứng tác giả là AI.
 
 ---
 
-## Quick start for users and AI agents
+## Quick start cho người dùng và AI agent
 
-Use this section when reading the repository from a fresh clone.
+Dùng phần này khi đọc repo từ một bản clone mới.
 
-### 1. Clone
+### 1. Clone repo
 
 ```bash
 git clone https://github.com/yourusername/vietnamese-ai-patterns.git
 cd vietnamese-ai-patterns
 ```
 
-### 2. Check runtime
+### 2. Kiểm tra runtime
 
-The core scripts use Python standard library modules only. Python 3.10+ is recommended.
+Core scripts chỉ dùng Python standard library. Khuyến nghị Python 3.10+.
 
 ```bash
 python --version
 ```
 
-For running tests, install `pytest` if it is not already available:
+Để chạy tests, cài `pytest` nếu môi trường chưa có:
 
 ```bash
 python -m pip install pytest
 ```
 
-### 3. Run an analysis
+### 3. Chạy analysis
 
 ```bash
 python scripts/analyze_text.py tests/samples/en/ai_like.txt --language en
@@ -104,37 +110,37 @@ python scripts/analyze_text.py tests/samples/vi/ai_like.txt --language vi
 python scripts/analyze_text.py tests/samples/en/ai_like.txt --language auto
 ```
 
-### 4. Generate a report
+### 4. Generate report
 
 ```bash
 python scripts/analyze_text.py tests/samples/en/ai_like.txt --language en | python scripts/generate_report.py - quick
 python scripts/analyze_text.py tests/samples/vi/ai_like.txt --language vi | python scripts/generate_report.py - detailed
 ```
 
-### 5. Run tests
+### 5. Chạy tests
 
 ```bash
 python -m pytest
 ```
 
-### 6. Use as an AI-agent skill
+### 6. Dùng như AI-agent skill
 
-AI agents should read these files in order:
+AI agent nên đọc các file theo thứ tự:
 
-1. `SKILL.md` - activation rules, output style, and detection layers
+1. `SKILL.md` - activation rules, output style và detection layers
 2. `WORKFLOW.md` - document review workflow
-3. `references/core/language-routing.md` - choose `vi`, `en`, or `auto`
-4. `references/core/severity-framework.md` - scoring semantics
-5. `references/languages/vi/ai-patterns-catalog.md` or `references/languages/en/ai-patterns-catalog.md` - selected language patterns
-6. Context guide under `references/languages/<language>/context-guides/` if the user provides a specific writing context
+3. `references/core/language-routing.md` - chọn `vi`, `en` hoặc `auto`
+4. `references/core/severity-framework.md` - ý nghĩa scoring
+5. `references/languages/vi/ai-patterns-catalog.md` hoặc `references/languages/en/ai-patterns-catalog.md` - pattern theo ngôn ngữ đã chọn
+6. Context guide trong `references/languages/<language>/context-guides/` nếu user có writing context cụ thể
 
-Agent rule of thumb: provide a quick assessment by default, and generate a detailed markdown report only when the user requests it.
+Agent rule of thumb: mặc định đưa quick assessment; chỉ generate detailed markdown report khi user yêu cầu.
 
 ---
 
 ## 🚀 Cài đặt
 
-### Option A: Use the command-line tools
+### Option A: Dùng command-line tools
 
 ```bash
 git clone https://github.com/yourusername/vietnamese-ai-patterns.git
@@ -142,26 +148,26 @@ cd vietnamese-ai-patterns
 python scripts/analyze_text.py tests/samples/en/ai_like.txt --language en
 ```
 
-No package installation is required for basic analysis because the scripts use Python standard library modules.
+Basic analysis không cần cài package vì scripts dùng Python standard library.
 
-### Option B: Use as an AI-agent skill
+### Option B: Dùng như AI-agent skill
 
-1. Clone or download this repository.
-2. Add the repository folder to your agent's skill/rules/knowledge location according to that agent's documentation.
-3. Ensure the agent can read at least:
+1. Clone hoặc download repo này.
+2. Thêm folder repo vào skill/rules/knowledge location theo tài liệu của agent đang dùng.
+3. Đảm bảo agent đọc được ít nhất:
    - `SKILL.md`
    - `WORKFLOW.md`
    - `references/core/`
    - `references/languages/`
-4. Restart or reload the agent session if required by your tool.
-5. Ask the agent to use `vietnamese-ai-patterns` for Vietnamese or English AI-writing-pattern review.
+4. Restart hoặc reload agent session nếu tool yêu cầu.
+5. Yêu cầu agent dùng `vietnamese-ai-patterns` để review AI-writing-pattern cho tiếng Việt hoặc English.
 
-### Option C: Use in Cursor-style rules
+### Option C: Dùng trong Cursor-style rules
 
-1. Clone or download this repository.
-2. Open your assistant or editor rule settings.
-3. Add [`SKILL.md`](SKILL.md) as the main rule or skill instruction.
-4. Keep the `references/` and `scripts/` folders available so the agent can inspect catalogs, workflow, and examples.
+1. Clone hoặc download repo này.
+2. Mở assistant/editor rule settings.
+3. Thêm [`SKILL.md`](SKILL.md) làm main rule hoặc skill instruction.
+4. Giữ folder `references/` và `scripts/` để agent inspect catalogs, workflow và examples.
 
 ---
 
@@ -405,6 +411,6 @@ Nếu bạn thấy hữu ích, hãy ⭐ star repository này!
 
 **[⬆ Lên đầu](#vietnamese-ai-patterns)**
 
-Made with ❤️ for Vietnamese language
+Made for Vietnamese language review
 
 </div>
