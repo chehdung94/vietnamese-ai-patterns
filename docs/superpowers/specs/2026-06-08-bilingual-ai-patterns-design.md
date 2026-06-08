@@ -2,7 +2,7 @@
 
 Date: 2026-06-08
 Status: approved design, written as implementation spec
-Project: L:\Promt\vietnamese-ai-patterns
+Project: vietnamese-ai-patterns
 
 ## Goal
 
