@@ -2,8 +2,8 @@
 
 Before pushing to GitHub:
 
-- Confirm repository root is `L:\Promt\vietnamese-ai-patterns`.
-- Do not push files from `L:\Promt\Vietbank_Presentation`.
+- Confirm you are publishing only this repository, not a parent workspace or unrelated project folder.
+- Do not push organization-specific, client-specific, or private working directories.
 - Check `.gitignore` excludes private inputs, generated reports, CSV/XLSX/PDF/DOCX files, logs, and `.cursor/`.
 - Run tests: `python -m pytest`.
 - Validate JSON files: `python -m json.tool scripts/data/en_patterns.json` and `python -m json.tool scripts/data/vi_patterns.json`.
