@@ -1,6 +1,6 @@
-# Contributing to Vietnamese AI Patterns
+# Contributing to AI Writing Patterns
 
-Thank you for your interest in contributing! This document provides guidelines for contributing to the Vietnamese AI Patterns skill.
+Thank you for your interest in contributing! This document provides guidelines for contributing to the AI Writing Patterns skill.
 
 ---
 

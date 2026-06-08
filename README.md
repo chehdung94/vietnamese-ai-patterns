@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# Vietnamese AI Patterns
+# AI Writing Patterns
 
 **Skill phát hiện AI writing pattern cho tiếng Việt, có English beta và kiến trúc language pack để mở rộng đa ngôn ngữ**
 
@@ -23,7 +23,7 @@
 
 ## 📋 Giới thiệu
 
-**Vietnamese AI Patterns** là bộ skill giúp phát hiện mật độ dấu hiệu văn bản giống AI. Tiếng Việt là language pack ổn định; tiếng Anh đang ở beta; cấu trúc mới dùng Core + Language Packs để mở rộng thêm ngôn ngữ sau này.
+**AI Writing Patterns** là bộ skill giúp phát hiện mật độ dấu hiệu văn bản giống AI. Tiếng Việt là language pack ổn định; tiếng Anh đang ở beta; cấu trúc mới dùng Core + Language Packs để mở rộng thêm ngôn ngữ sau này.
 
 ### ✨ Tính năng nổi bật
 
@@ -84,8 +84,8 @@ Dùng phần này khi đọc repo từ một bản clone mới.
 ### 1. Clone repo
 
 ```bash
-git clone https://github.com/yourusername/vietnamese-ai-patterns.git
-cd vietnamese-ai-patterns
+git clone https://github.com/yourusername/ai-writing-patterns.git
+cd ai-writing-patterns
 ```
 
 ### 2. Kiểm tra runtime
@@ -143,8 +143,8 @@ Agent rule of thumb: mặc định đưa quick assessment; chỉ generate detail
 ### Option A: Dùng command-line tools
 
 ```bash
-git clone https://github.com/yourusername/vietnamese-ai-patterns.git
-cd vietnamese-ai-patterns
+git clone https://github.com/yourusername/ai-writing-patterns.git
+cd ai-writing-patterns
 python scripts/analyze_text.py tests/samples/en/ai_like.txt --language en
 ```
 
@@ -160,7 +160,7 @@ Basic analysis không cần cài package vì scripts dùng Python standard libra
    - `references/core/`
    - `references/languages/`
 4. Restart hoặc reload agent session nếu tool yêu cầu.
-5. Yêu cầu agent dùng `vietnamese-ai-patterns` để review AI-writing-pattern cho tiếng Việt hoặc English.
+5. Yêu cầu agent dùng `ai-writing-patterns` để review AI-writing-pattern cho tiếng Việt hoặc English.
 
 ### Option C: Dùng trong Cursor-style rules
 
@@ -397,7 +397,7 @@ Xem [CONTRIBUTORS.md](CONTRIBUTORS.md) cho danh sách đóng góp.
 
 ## 📜 License
 
-[Apache License 2.0](LICENSE) © 2026 Vietnamese AI Patterns Contributors
+[Apache License 2.0](LICENSE) © 2026 AI Writing Patterns Contributors
 
 ---
 
@@ -409,7 +409,7 @@ Nếu bạn thấy hữu ích, hãy ⭐ star repository này!
 
 <div align="center">
 
-**[⬆ Lên đầu](#vietnamese-ai-patterns)**
+**[⬆ Lên đầu](#ai-writing-patterns)**
 
 Made for Vietnamese language review
 

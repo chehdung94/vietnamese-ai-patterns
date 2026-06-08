@@ -1,5 +1,5 @@
 ---
-name: vietnamese-ai-patterns
+name: ai-writing-patterns
 description: >
   Identify AI-generated text patterns in Vietnamese and English writing and provide correction guidance.
   Use when users need to: (1) Check Vietnamese or English text for AI writing signs,
@@ -9,7 +9,7 @@ description: >
   Supports technical documents, business emails, SOPs, proposals, and academic papers.
 ---
 
-# Vietnamese AI Patterns
+# AI Writing Patterns
 
 Identify AI-generated text patterns in Vietnamese and English writing and provide correction guidance. The skill is now structured for future multilingual expansion using core logic plus language packs.
 

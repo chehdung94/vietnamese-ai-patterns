@@ -1,10 +1,10 @@
 # Contributors
 
-Thank you to everyone who has contributed to Vietnamese AI Patterns!
+Thank you to everyone who has contributed to AI Writing Patterns!
 
 ## Core Team
 
-- **Initial Development** - Vietnamese AI Patterns Team
+- **Initial Development** - AI Writing Patterns Team
 
 ## Contributors
 

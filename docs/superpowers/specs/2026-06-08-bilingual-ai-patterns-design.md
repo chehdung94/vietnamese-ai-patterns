@@ -2,11 +2,11 @@
 
 Date: 2026-06-08
 Status: approved design, written as implementation spec
-Project: vietnamese-ai-patterns
+Project: ai-writing-patterns
 
 ## Goal
 
-Extend the current Vietnamese AI Patterns skill so it can detect AI-like writing patterns in both Vietnamese and English now, while staying ready for more languages later.
+Extend the current AI Writing Patterns skill so it can detect AI-like writing patterns in both Vietnamese and English now, while staying ready for more languages later.
 
 The chosen direction is Core plus Language Packs:
 
@@ -44,7 +44,7 @@ After implementation, public references are organized under `references/core/` a
 Use this layout over time:
 
 ```text
-vietnamese-ai-patterns/
+ai-writing-patterns/
   SKILL.md
   WORKFLOW.md
   README.md
@@ -419,9 +419,9 @@ Done when:
 - Formal technical and academic samples are not over-penalized.
 - Citation/tool residue is caught strongly.
 
-### Phase 5: Rebrand later
+### Phase 5: Rebrand for public multilingual scope
 
-Only after VI and EN are stable, consider renaming the repo to ai-writing-patterns or multilingual-ai-patterns.
+Repo public name is `ai-writing-patterns`, while Vietnamese remains the stable language pack and English remains beta.
 
 ## Risks and mitigations
 

@@ -7,6 +7,6 @@ Public references used for bilingual expansion:
 
 Internal baseline:
 
-- Existing Vietnamese AI Patterns skill materials in this repository.
+- Existing AI Writing Patterns skill materials in this repository.
 
 Do not add private reports, logs, exports, prompts, or client data to this source list or repository.

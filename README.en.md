@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# Vietnamese AI Patterns
+# AI Writing Patterns
 
 **AI writing pattern detection skill for Vietnamese, with English beta and multilingual-ready language packs**
 
@@ -23,7 +23,7 @@
 
 ## Overview
 
-**Vietnamese AI Patterns** helps detect the density of AI-like writing signs. Vietnamese is the stable language pack; English is beta; the repo uses a Core + Language Packs architecture for future multilingual expansion.
+**AI Writing Patterns** helps detect the density of AI-like writing signs. Vietnamese is the stable language pack; English is beta; the repo uses a Core + Language Packs architecture for future multilingual expansion.
 
 ### Highlights
 
@@ -83,8 +83,8 @@ Use this section when reading the repository from a fresh clone.
 ### 1. Clone
 
 ```bash
-git clone https://github.com/yourusername/vietnamese-ai-patterns.git
-cd vietnamese-ai-patterns
+git clone https://github.com/yourusername/ai-writing-patterns.git
+cd ai-writing-patterns
 ```
 
 ### 2. Check runtime
@@ -142,8 +142,8 @@ Agent rule of thumb: provide a quick assessment by default, and generate a detai
 ### Option A: Use the command-line tools
 
 ```bash
-git clone https://github.com/yourusername/vietnamese-ai-patterns.git
-cd vietnamese-ai-patterns
+git clone https://github.com/yourusername/ai-writing-patterns.git
+cd ai-writing-patterns
 python scripts/analyze_text.py tests/samples/en/ai_like.txt --language en
 ```
 
@@ -159,7 +159,7 @@ Basic analysis does not require package installation because the scripts use Pyt
    - `references/core/`
    - `references/languages/`
 4. Restart or reload the agent session if required by your tool.
-5. Ask the agent to use `vietnamese-ai-patterns` for Vietnamese or English AI-writing-pattern review.
+5. Ask the agent to use `ai-writing-patterns` for Vietnamese or English AI-writing-pattern review.
 
 ### Option C: Use in Cursor-style rules
 
@@ -301,13 +301,13 @@ See [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## License
 
-[Apache License 2.0](LICENSE) (c) 2026 Vietnamese AI Patterns Contributors
+[Apache License 2.0](LICENSE) (c) 2026 AI Writing Patterns Contributors
 
 ---
 
 <div align="center">
 
-**[Back to top](#vietnamese-ai-patterns)**
+**[Back to top](#ai-writing-patterns)**
 
 Made for multilingual AI-writing-pattern review
 

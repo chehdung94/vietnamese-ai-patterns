@@ -1,4 +1,4 @@
-# Vietnamese AI Patterns - Review Workflow
+# AI Writing Patterns - Review Workflow
 
 Complete workflow for reviewing documents and providing human-style editing suggestions. Supports Vietnamese and English, with language-specific pattern packs and shared scoring principles.
 

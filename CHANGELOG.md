@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the Vietnamese AI Patterns skill.
+All notable changes to the AI Writing Patterns skill.
 
 ## [1.3.0] - 2026-06-08
 
