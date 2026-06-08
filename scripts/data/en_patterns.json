@@ -7,7 +7,9 @@
       {"name": "promotional_language", "regex": "\\b(nestled within|breathtaking|seamless|world-class|powerful and intuitive)\\b"},
       {"name": "vague_attribution", "regex": "\\b(experts believe|many argue|it is widely recognized|observers note)\\b"},
       {"name": "notability_name_dropping", "regex": "\\b(Forbes|Wired|TechCrunch|New York Times|BBC|CNN)\\b.*\\b(covered|featured|reported|mentioned)\\b|\\b(covered|featured|reported|mentioned)\\b.*\\b(Forbes|Wired|TechCrunch|New York Times|BBC|CNN)\\b"},
-      {"name": "superficial_analysis", "regex": "\\b(symboliz(?:es|ing)|reflect(?:s|ing)|showcas(?:es|ing))\\b.*\\b(impact|importance|potential|industry|era)\\b"}
+      {"name": "superficial_analysis", "regex": "\\b(symboliz(?:es|ing)|reflect(?:s|ing)|showcas(?:es|ing))\\b.*\\b(impact|importance|potential|industry|era)\\b"},
+      {"name": "unsupported_notability_claim", "regex": "\\b(renowned|notable|award-winning|globally respected|visionary|thought leader|leading voice)\\b"},
+      {"name": "authority_stacking", "regex": "\\b(Forbes|Wired|TechCrunch|New York Times|BBC|CNN)\\b.*,.*\\b(Forbes|Wired|TechCrunch|New York Times|BBC|CNN)\\b|\\bvarious sources\\b"}
     ],
     "medium": [
       {"name": "ai_vocabulary", "regex": "\\b(delve|landscape|realm|underscore|showcase|foster|leverage|robust|holistic|dynamic)\\b"},
@@ -15,12 +17,15 @@
       {"name": "negative_parallelism", "regex": "\\b(not just|not merely|not only)\\b.*\\b(but also|but)\\b"},
       {"name": "rule_of_three", "regex": "\\b[a-z]+, [a-z]+, and [a-z]+\\b"},
       {"name": "citation_artifact", "regex": "\\[(citation needed|source needed|clarification needed)\\]"},
-      {"name": "generic_alignment", "regex": "\\b(streamlines operations|culture of innovation|across the organization)\\b"}
+      {"name": "generic_alignment", "regex": "\\b(streamlines operations|culture of innovation|across the organization)\\b"},
+      {"name": "generic_disclaimer", "regex": "\\b(it is important to note|it should be noted|according to various sources|some sources suggest)\\b"},
+      {"name": "conclusion_filler", "regex": "\\b(usher in a new era|paradigm shift|human ingenuity|revolutionize the industry)\\b"}
     ],
     "low": [
       {"name": "inline_header_style", "regex": "\\*\\*[^*]{2,40}:\\*\\*"},
       {"name": "em_dash", "regex": "--|—"},
-      {"name": "generic_intro", "regex": "\\b(in today's world|in the modern era|rapidly evolving)\\b"}
+      {"name": "generic_intro", "regex": "\\b(in today's world|in the modern era|rapidly evolving)\\b"},
+      {"name": "heading_artifact", "regex": "(?m)^(Early life|Career|Awards|Legacy|Reception|Personal life)$"}
     ]
   }
 }
